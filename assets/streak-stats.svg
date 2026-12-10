@@ -15,11 +15,11 @@
   <text x="504" y="47" text-anchor="end" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">last 365 days</text>
   <rect x="16" y="66" width="212" height="78" rx="10" fill="#ffffff" fill-opacity="0.03" stroke="#30363d"/>
   <text x="32" y="91" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.5">CURRENT STREAK</text>
-  <text x="32" y="127" fill="#58a6ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">— <tspan font-size="13" font-weight="400" fill="#8b949e">days</tspan></text>
+  <text x="32" y="127" fill="#58a6ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">5 <tspan font-size="13" font-weight="400" fill="#8b949e">days</tspan></text>
   <rect x="240" y="66" width="126" height="78" rx="10" fill="#ffffff" fill-opacity="0.025" stroke="#30363d"/>
   <text x="254" y="91" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">LONGEST</text>
-  <text x="254" y="127" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">—</text>
+  <text x="254" y="127" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">5</text>
   <rect x="378" y="66" width="126" height="78" rx="10" fill="#ffffff" fill-opacity="0.025" stroke="#30363d"/>
   <text x="392" y="91" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">THIS YEAR</text>
-  <text x="392" y="127" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">—</text>
+  <text x="392" y="127" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">48</text>
 </svg>
