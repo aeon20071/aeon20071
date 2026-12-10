@@ -1,19 +1,6 @@
-<table>
-<tr>
-<td>
-
-# Hello World ! 🚀
+# Hello World ! 🚀 &nbsp;&nbsp;&nbsp;[![Visitors](https://komarev.com/ghpvc/?username=aeon20071&label=Visitors&color=4285F4&style=flat&logo=github)](https://github.com/aeon20071)
 
 > 👨‍💻 Master of Software Engineering · IT staff in public institution
-
-</td>
-<td align="right">
-
-[![Visitors](https://komarev.com/ghpvc/?username=aeon20071&label=Visitors&color=4285F4&style=flat&logo=github)](https://github.com/aeon20071)
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -39,9 +26,9 @@
 
 ### 📄 Publication
 
-> **DACD**: a dynamic adaptive concept drift learning method for streaming data.
+[![Applied Intelligence · 2026](https://img.shields.io/badge/Applied%20Intelligence-2026-4285F4?style=for-the-badge&logo=springer)](https://doi.org/10.1007/s10489-026-07520-7)
 
-[![Applied Intelligence · 2026](https://img.shields.io/badge/Applied%20Intelligence-2026-4285F4?style=for-the-badge&logo=springer)](https://doi.org/10.1007/s10489-026-07520-7) DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
+> **DACD**: a dynamic adaptive concept drift learning method for streaming data. DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
 
 ---
 
