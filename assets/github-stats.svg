@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="262" viewBox="0 0 520 262" role="img" aria-label="GitHub statistics for aeon20071">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4285f4"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="518" height="260" rx="14" fill="url(#bg)" stroke="#30363d"/>
+  <rect x="16" y="20" width="30" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="16" y="48" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.6">GITHUB STATS</text>
+  <text x="504" y="47" text-anchor="end" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">@aeon20071</text>
+  <rect x="16" y="66" width="222" height="52" rx="8" fill="#ffffff" fill-opacity="0.025" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="30" y="86" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.4">PUBLIC REPOS</text>
+  <text x="30" y="108" fill="#58a6ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">5</text>
+  <rect x="250" y="66" width="222" height="52" rx="8" fill="#ffffff" fill-opacity="0.025" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="264" y="86" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.4">TOTAL STARS</text>
+  <text x="264" y="108" fill="#58a6ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">29</text>
+  <rect x="16" y="128" width="222" height="52" rx="8" fill="#ffffff" fill-opacity="0.025" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="30" y="148" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.4">TOTAL FORKS</text>
+  <text x="30" y="170" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">0</text>
+  <rect x="250" y="128" width="222" height="52" rx="8" fill="#ffffff" fill-opacity="0.025" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="264" y="148" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.4">FOLLOWERS</text>
+  <text x="264" y="170" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">1</text>
+  <rect x="16" y="190" width="222" height="52" rx="8" fill="#ffffff" fill-opacity="0.025" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="30" y="210" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.4">CONTRIBUTIONS / YEAR</text>
+  <text x="30" y="232" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">—</text>
+  <rect x="250" y="190" width="222" height="52" rx="8" fill="#ffffff" fill-opacity="0.025" stroke="#30363d" stroke-opacity="0.7"/>
+  <text x="264" y="210" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.4">LONGEST STREAK</text>
+  <text x="264" y="232" fill="#e8eaed" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">—</text>
+</svg>
