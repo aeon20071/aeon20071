@@ -1,24 +1,11 @@
-<div align="center">
+## 你好，我是 Allen 👋
 
-# 你好，我是 Allen 👋
-
-**Hi there! · こんにちは**
-
-Master of Software Engineering · IT staff in a public institution
+> 软件工程硕士，现在事业单位信息科做技术工作；平时折腾本地 AI 部署、全栈博客与 WinUI 桌面工具，研究方向是流式数据上的概念漂移。
+> Master of Software Engineering · IT staff in a public institution.
 
 [![Visitors](https://komarev.com/ghpvc/?username=aeon20071&label=Visitors&color=4285F4&style=flat&logo=github)](https://github.com/aeon20071)
 
-</div>
-
----
-
-### 🧭 About
-
-> 软件工程硕士，现在事业单位信息科做技术工作；平时折腾本地 AI 部署、全栈博客与 WinUI 桌面工具，研究方向是流式数据上的概念漂移。
-
 ### 🛠 Tech Stack
-
-<div align="center">
 
 **后端**
 
@@ -39,17 +26,25 @@ Master of Software Engineering · IT staff in a public institution
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-</div>
+### 🐱 GitHub Data
 
-### 📊 GitHub Data
+<!--START_SECTION:stats-->
 
-<div align="center">
+> 📜 7 Public Repositories · 3 Private Repositories
+> ⭐ 29 Stars · 🍴 0 Forks
+> 🏆 119 Contributions this year · 🔥 Longest streak 5 days
 
-![GitHub statistics](https://raw.githubusercontent.com/aeon20071/aeon20071/main/assets/github-stats.svg)
+```
+💬 Mostly Code In
+CSS         2 repos  ██████████████████
+C#          1 repos  █████████░░░░░░░░░
+C++         1 repos  █████████░░░░░░░░░
+Java        1 repos  █████████░░░░░░░░░
+JavaScript  1 repos  █████████░░░░░░░░░
+Python      1 repos  █████████░░░░░░░░░
+```
 
-![Contribution streak](https://raw.githubusercontent.com/aeon20071/aeon20071/main/assets/streak-stats.svg)
-
-</div>
+<!--END_SECTION:stats-->
 
 ### 🚀 Selected Projects
 
@@ -68,10 +63,4 @@ Master of Software Engineering · IT staff in a public institution
 
 📧 [aeolian20071@foxmail.com](mailto:aeolian20071@foxmail.com)
 
----
-
-<div align="center">
-
-<sub>Stat cards are regenerated daily by a local GitHub Action · no third-party card service</sub>
-
-</div>
+<sub>Stats are refreshed daily by a local GitHub Action · no third-party card service</sub>
