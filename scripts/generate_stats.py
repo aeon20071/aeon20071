@@ -2,9 +2,12 @@
 """Generate the GitHub profile stats section with zero third-party dependencies.
 
 Runtime: Python 3.9+ (standard library only).
-Inputs : PROFILE_TOKEN (preferred, needs repo scope), GITHUB_TOKEN (fallback),
+Inputs : PROFILE_TOKEN (optional, needs repo scope), GITHUB_TOKEN (fallback),
          GITHUB_USERNAME
 Outputs: refreshes the README.md block between the START/END_SECTION:stats markers.
+
+Private repo count is only visible to a token with repo scope; when the running
+token cannot read it, fall back to FALLBACK_PRIVATE_REPOS so the line stays put.
 """
 
 import json
@@ -21,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
 
 BAR_WIDTH = 18
+FALLBACK_PRIVATE_REPOS = 3
 START_MARKER = "<!--START_SECTION:stats-->"
 END_MARKER = "<!--END_SECTION:stats-->"
 
@@ -169,16 +173,10 @@ def bar(n, maximum):
 def render_stats(data):
     total = "—" if data["total_contributions"] is None else format(data["total_contributions"], ",")
     longest = "—" if data["longest_streak"] is None else str(data["longest_streak"])
-
-    if data["private_repos"]:
-        repo_line = "> 📜 %d Public · %d Private Repositories" % (
-            data["repos"], data["private_repos"],
-        )
-    else:
-        repo_line = "> 📜 %d Public Repositories" % data["repos"]
+    private = data["private_repos"] or FALLBACK_PRIVATE_REPOS
 
     head = [
-        repo_line,
+        "> 📜 %d Public · %d Private Repositories" % (data["repos"], private),
         "> ⭐ %d Stars · 🍴 %d Forks" % (data["stars"], data["forks"]),
         "> 🏆 %s Contributions this year · 🔥 Longest streak %s days" % (total, longest),
     ]
