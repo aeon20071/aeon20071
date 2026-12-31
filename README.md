@@ -30,18 +30,18 @@
 
 <!--START_SECTION:stats-->
 
-> 📜 7 Public Repositories · 3 Private Repositories
+> 📜 7 Public Repositories · 0 Private Repositories
 > ⭐ 29 Stars · 🍴 0 Forks
-> 🏆 119 Contributions this year · 🔥 Longest streak 5 days
+> 🏆 130 Contributions this year · 🔥 Longest streak 5
 
 ```
 💬 Mostly Code In
-CSS         2 repos  ██████████████████
-C#          1 repos  █████████░░░░░░░░░
-C++         1 repos  █████████░░░░░░░░░
-Java        1 repos  █████████░░░░░░░░░
-JavaScript  1 repos  █████████░░░░░░░░░
-Python      1 repos  █████████░░░░░░░░░
+CSS          2 repos  ██████████████████
+C#           1 repos  █████████░░░░░░░░░
+C++          1 repos  █████████░░░░░░░░░
+Java         1 repos  █████████░░░░░░░░░
+JavaScript   1 repos  █████████░░░░░░░░░
+Python       1 repos  █████████░░░░░░░░░
 ```
 
 <!--END_SECTION:stats-->
