@@ -1,29 +1,30 @@
-## Hi, I'm Allen 👋
+## Hi there, I'm Allen 👋
 
 > MSc in Software Engineering, working in the IT section of a public institution. I tinker with local AI deployment, full-stack blogs and WinUI desktop tools; my research focuses on concept drift over streaming data.
 
 [![Visitors](https://komarev.com/ghpvc/?username=aeon20071&label=Visitors&color=4285F4&style=flat&logo=github)](https://github.com/aeon20071)
 
-### 📊 GitHub Stats
+<!--START_SECTION:stats-->
+**🐱 My GitHub Data**
 
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aeon20071">
-        <img src="https://github-readme-stats-fast.vercel.app/api?username=aeon20071&show_icons=true&count_private=true&hide_border=true&title_color=4285F4&icon_color=4285F4&text_color=24292f&bg_color=ffffff" alt="Allen Lau's GitHub Stats" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aeon20071">
-        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aeon20071&layout=compact&hide_border=true&title_color=4285F4&text_color=24292f&bg_color=ffffff&langs_count=8" alt="Top Languages" />
-      </a>
-    </td>
-  </tr>
-</table>
+> 📜 7 Public Repositories
+> 🔑 3 Private Repositories
+> ⭐ 29 Stars · 🍴 0 Forks
+> 👥 1 Follower
+> 🏆 138 Contributions in the Year 2026
+> 🔥 Longest Streak 5 Days
 
-<a href="https://github.com/aeon20071">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aeon20071&hide_border=true&ring=4285F4&fire=4285F4&currStreakLabel=4285F4&longStreakLabel=4285F4&background=ffffff&sideLabels=24292f&sideStats=24292f&dates=6a737d" alt="GitHub Streak" />
-</a>
+**💬 Mostly Code In**
+
+```text
+CSS          2 repos  ██████████████████  28.57 %
+C#           1 repos  █████████░░░░░░░░░  14.29 %
+C++          1 repos  █████████░░░░░░░░░  14.29 %
+Java         1 repos  █████████░░░░░░░░░  14.29 %
+JavaScript   1 repos  █████████░░░░░░░░░  14.29 %
+Python       1 repos  █████████░░░░░░░░░  14.29 %
+```
+<!--END_SECTION:stats-->
 
 ### 🛠 Tech Stack
 
@@ -78,5 +79,3 @@
 ### 📬 Contact
 
 📧 [aeolian20071@foxmail.com](mailto:aeolian20071@foxmail.com)
-
-<sub>Stats rendered by third-party GitHub readme-stats services</sub>
