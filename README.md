@@ -30,9 +30,9 @@
 
 <!--START_SECTION:stats-->
 
-> 📜 7 Public Repositories · 0 Private Repositories
+> 📜 7 Public Repositories
 > ⭐ 29 Stars · 🍴 0 Forks
-> 🏆 130 Contributions this year · 🔥 Longest streak 5
+> 🏆 133 Contributions this year · 🔥 Longest streak 5 days
 
 ```
 💬 Mostly Code In
