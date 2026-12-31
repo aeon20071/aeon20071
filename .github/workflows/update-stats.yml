@@ -33,6 +33,7 @@ jobs:
 
       - name: Generate stats section
         env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: aeon20071
         run: python scripts/generate_stats.py
