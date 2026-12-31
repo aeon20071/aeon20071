@@ -4,6 +4,27 @@
 
 [![Visitors](https://komarev.com/ghpvc/?username=aeon20071&label=Visitors&color=4285F4&style=flat&logo=github)](https://github.com/aeon20071)
 
+### 📊 GitHub Stats
+
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aeon20071">
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=aeon20071&show_icons=true&count_private=true&hide_border=true&title_color=4285F4&icon_color=4285F4&text_color=24292f&bg_color=ffffff" alt="Allen Lau's GitHub Stats" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aeon20071">
+        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aeon20071&layout=compact&hide_border=true&title_color=4285F4&text_color=24292f&bg_color=ffffff&langs_count=8" alt="Top Languages" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<a href="https://github.com/aeon20071">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aeon20071&hide_border=true&ring=4285F4&fire=4285F4&currStreakLabel=4285F4&longStreakLabel=4285F4&background=ffffff&sideLabels=24292f&sideStats=24292f&dates=6a737d" alt="GitHub Streak" />
+</a>
+
 ### 🛠 Tech Stack
 
 **Backend**
@@ -24,26 +45,6 @@
 ![WinUI 3](https://img.shields.io/badge/WinUI%203-0078D4?style=flat&logo=windows&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-
-### 🐱 GitHub Data
-
-<!--START_SECTION:stats-->
-
-> 📜 7 Public · 3 Private Repositories
-> ⭐ 29 Stars · 🍴 0 Forks
-> 🏆 138 Contributions this year · 🔥 Longest streak 5 days
-
-```
-💬 Mostly Code In
-CSS          2 repos  ██████████████████
-C#           1 repos  █████████░░░░░░░░░
-C++          1 repos  █████████░░░░░░░░░
-Java         1 repos  █████████░░░░░░░░░
-JavaScript   1 repos  █████████░░░░░░░░░
-Python       1 repos  █████████░░░░░░░░░
-```
-
-<!--END_SECTION:stats-->
 
 ### 🚀 Selected Projects
 
@@ -78,4 +79,4 @@ Python       1 repos  █████████░░░░░░░░░
 
 📧 [aeolian20071@foxmail.com](mailto:aeolian20071@foxmail.com)
 
-<sub>Stats are refreshed daily by a local GitHub Action · no third-party card service</sub>
+<sub>Stats rendered by third-party GitHub readme-stats services</sub>
