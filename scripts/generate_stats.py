@@ -2,7 +2,8 @@
 """Generate the GitHub profile stats section with zero third-party dependencies.
 
 Runtime: Python 3.9+ (standard library only).
-Inputs : GITHUB_TOKEN (optional but recommended), GITHUB_USERNAME
+Inputs : PROFILE_TOKEN (preferred, needs repo scope), GITHUB_TOKEN (fallback),
+         GITHUB_USERNAME
 Outputs: refreshes the README.md block between the START/END_SECTION:stats markers.
 """
 
@@ -14,7 +15,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 LOGIN = os.environ.get("GITHUB_USERNAME", "aeon20071")
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TOKEN = os.environ.get("PROFILE_TOKEN", "") or os.environ.get("GITHUB_TOKEN", "")
 API_ROOT = "https://api.github.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
@@ -61,6 +62,7 @@ def collect_data():
     data = {
         "login": LOGIN,
         "repos": 0,
+        "private_repos": 0,
         "stars": 0,
         "forks": 0,
         "followers": 0,
@@ -73,9 +75,17 @@ def collect_data():
 
     repos = []
     try:
-        user = api_get("/users/" + LOGIN)
-        data["repos"] = user.get("public_repos", 0)
-        data["followers"] = user.get("followers", 0)
+        # Authenticated endpoint: exposes owned_private_repos when the token
+        # has repo scope. Falls back to the public profile otherwise.
+        try:
+            me = api_get("/user")
+            data["private_repos"] = me.get("owned_private_repos", 0)
+            data["repos"] = me.get("public_repos", 0)
+            data["followers"] = me.get("followers", 0)
+        except Exception:
+            user = api_get("/users/" + LOGIN)
+            data["repos"] = user.get("public_repos", 0)
+            data["followers"] = user.get("followers", 0)
 
         for page in range(1, 6):
             chunk = api_get(
@@ -160,8 +170,15 @@ def render_stats(data):
     total = "—" if data["total_contributions"] is None else format(data["total_contributions"], ",")
     longest = "—" if data["longest_streak"] is None else str(data["longest_streak"])
 
+    if data["private_repos"]:
+        repo_line = "> 📜 %d Public · %d Private Repositories" % (
+            data["repos"], data["private_repos"],
+        )
+    else:
+        repo_line = "> 📜 %d Public Repositories" % data["repos"]
+
     head = [
-        "> 📜 %d Public Repositories" % data["repos"],
+        repo_line,
         "> ⭐ %d Stars · 🍴 %d Forks" % (data["stars"], data["forks"]),
         "> 🏆 %s Contributions this year · 🔥 Longest streak %s days" % (total, longest),
     ]
