@@ -48,12 +48,12 @@ Python       1 repos  █████████░░░░░░░░░
 ### 🚀 Selected Projects
 
 | **[SW-Blog](https://github.com/aeon20071/SW-Blog)** | **[Pirrorism_Blog](https://github.com/aeon20071/Pirrorism_Blog)** |
-| --- | --- |
+| :--- | :--- |
 | Official blog of the university Software Association | Personal blog built on Astro 7 + Tailwind CSS 4, hand-styled with Fluent 2 tokens, pure static output |
 | `Java 17` · `Spring Boot 2.7` · `MyBatis` · `Thymeleaf` · `MySQL 8` · MD3 | `Astro 7` · `Tailwind CSS 4` · `Fluent 2` |
 
 | **[StartIconStudio](https://github.com/aeon20071/StartIconStudio)** | **[PolarDayImage_Blog](https://github.com/aeon20071/PolarDayImage_Blog)** |
-| --- | --- |
+| :--- | :--- |
 | WinUI 3 / C# tool to customize Start Menu icons and tidy up leftover shortcuts | Static HTML5 course-project blog |
 | `WinUI 3` · `C#` · Windows App SDK | `HTML5` · `CSS` |
 
