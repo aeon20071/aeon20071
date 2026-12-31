@@ -8,10 +8,15 @@
 **🐱 My GitHub Data**
 
 > 📜 7 Public Repositories
+>
 > 🔑 3 Private Repositories
+>
 > ⭐ 29 Stars · 🍴 0 Forks
+>
 > 👥 1 Follower
+>
 > 🏆 138 Contributions in the Year 2026
+>
 > 🔥 Longest Streak 5 Days
 
 **💬 Mostly Code In**
