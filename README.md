@@ -47,21 +47,32 @@ Python       1 repos  █████████░░░░░░░░░
 
 ### 🚀 Selected Projects
 
-| **[SW-Blog](https://github.com/aeon20071/SW-Blog)** | **[Pirrorism_Blog](https://github.com/aeon20071/Pirrorism_Blog)** |
-| :--- | :--- |
-| Official blog of the university Software Association | Personal blog built on Astro 7 + Tailwind CSS 4, hand-styled with Fluent 2 tokens, pure static output |
-| `Java 17` · `Spring Boot 2.7` · `MyBatis` · `Thymeleaf` · `MySQL 8` · MD3 | `Astro 7` · `Tailwind CSS 4` · `Fluent 2` |
+**Web & Desktop**
 
-| **[StartIconStudio](https://github.com/aeon20071/StartIconStudio)** | **[PolarDayImage_Blog](https://github.com/aeon20071/PolarDayImage_Blog)** |
-| :--- | :--- |
-| WinUI 3 / C# tool to customize Start Menu icons and tidy up leftover shortcuts | Static HTML5 course-project blog |
-| `WinUI 3` · `C#` · Windows App SDK | `HTML5` · `CSS` |
+- **[SW-Blog](https://github.com/aeon20071/SW-Blog)** — Official blog of the university Software Association
+  `Java 17` · `Spring Boot 2.7` · `MyBatis` · `Thymeleaf` · `MySQL 8` · MD3
+- **[Pirrorism_Blog](https://github.com/aeon20071/Pirrorism_Blog)** — Personal blog on Astro 7 + Tailwind CSS 4, hand-styled with Fluent 2 tokens, pure static output
+  `Astro 7` · `Tailwind CSS 4` · `Fluent 2`
+- **[StartIconStudio](https://github.com/aeon20071/StartIconStudio)** — WinUI 3 / C# tool for customizing Start Menu icons and tidying leftover shortcuts
+  `WinUI 3` · `C#` · Windows App SDK
+- **[PolarDayImage_Blog](https://github.com/aeon20071/PolarDayImage_Blog)** — Static HTML5 course-project blog
+  `HTML5` · `CSS`
+
+**Research · Concept Drift** *(private repos, access restricted)*
+
+- 🔒 **[DACD](https://github.com/aeon20071/DACD)** — Dynamic adaptive concept-drift learning for streaming data (published, see below)
+  `Python` · `Concept Drift` · `Streaming Data`
+- 🔒 **[FSCD](https://github.com/aeon20071/FSCD)** — Feature-weighting and sliding-window concept-drift classification
+  `Python` · `Concept Drift` · `Sliding Window`
+- 🔒 **[UR-Net](https://github.com/aeon20071/UR-Net)** — Lightweight residual network for tabular stream classification under mixed concept drift
+  `Python` · `Concept Drift` · `Residual Network`
 
 ### 📚 Research
 
 [![Applied Intelligence · 2026](https://img.shields.io/badge/Applied%20Intelligence-2026-4285F4?style=for-the-badge&logo=springer)](https://doi.org/10.1007/s10489-026-07520-7)
 
-> **DACD**: A dynamic adaptive concept-drift learning method for streaming data. DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
+- **[DACD](https://doi.org/10.1007/s10489-026-07520-7)** — A dynamic adaptive concept-drift learning method for streaming data. *Applied Intelligence*, 2026. DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
+- **UR-Net** — Uncertainty-Aware Residual Network for Concept Drift Adaptation. *Journal of Shandong University (Engineering Science)*, forthcoming.
 
 ### 📬 Contact
 
