@@ -1,13 +1,12 @@
-## 你好，我是 Allen 👋
+## Hi, I'm Allen 👋
 
-> 软件工程硕士，现在事业单位信息科做技术工作；平时折腾本地 AI 部署、全栈博客与 WinUI 桌面工具，研究方向是流式数据上的概念漂移。
-> Master of Software Engineering · IT staff in a public institution.
+> MSc in Software Engineering, working in the IT section of a public institution. I tinker with local AI deployment, full-stack blogs and WinUI desktop tools; my research focuses on concept drift over streaming data.
 
 [![Visitors](https://komarev.com/ghpvc/?username=aeon20071&label=Visitors&color=4285F4&style=flat&logo=github)](https://github.com/aeon20071)
 
 ### 🛠 Tech Stack
 
-**后端**
+**Backend**
 
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.7-6DB33F?style=flat&logo=spring&logoColor=white)
@@ -15,7 +14,7 @@
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat)
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**前端 · 桌面 · 数据**
+**Frontend · Desktop · Data**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -30,7 +29,7 @@
 
 <!--START_SECTION:stats-->
 
-> 📜 7 Public Repositories
+> 📜 7 Public · 3 Private Repositories
 > ⭐ 29 Stars · 🍴 0 Forks
 > 🏆 135 Contributions this year · 🔥 Longest streak 5 days
 
@@ -48,16 +47,21 @@ Python       1 repos  █████████░░░░░░░░░
 
 ### 🚀 Selected Projects
 
-- **[SW-Blog](https://github.com/aeon20071/SW-Blog)** — Spring Boot 2.7 · MyBatis · Thymeleaf · MySQL 8，软件协会官方博客，Material Design 3
-- **[Pirrorism_Blog](https://github.com/aeon20071/Pirrorism_Blog)** — Astro 7 · Tailwind CSS 4 个人博客，Fluent 2 风格，纯静态输出
-- **[StartIconStudio](https://github.com/aeon20071/StartIconStudio)** — WinUI 3 / C# 开始菜单图标管理工具，支持图标包替换与残留快捷方式整理
-- **[PolarDayImage_Blog](https://github.com/aeon20071/PolarDayImage_Blog)** — HTML5 静态网页博客
+| **[SW-Blog](https://github.com/aeon20071/SW-Blog)** | **[Pirrorism_Blog](https://github.com/aeon20071/Pirrorism_Blog)** |
+| --- | --- |
+| Official blog of the university Software Association | Personal blog built on Astro 7 + Tailwind CSS 4, hand-styled with Fluent 2 tokens, pure static output |
+| `Java 17` · `Spring Boot 2.7` · `MyBatis` · `Thymeleaf` · `MySQL 8` · MD3 | `Astro 7` · `Tailwind CSS 4` · `Fluent 2` |
+
+| **[StartIconStudio](https://github.com/aeon20071/StartIconStudio)** | **[PolarDayImage_Blog](https://github.com/aeon20071/PolarDayImage_Blog)** |
+| --- | --- |
+| WinUI 3 / C# tool to customize Start Menu icons and tidy up leftover shortcuts | Static HTML5 course-project blog |
+| `WinUI 3` · `C#` · Windows App SDK | `HTML5` · `CSS` |
 
 ### 📚 Research
 
 [![Applied Intelligence · 2026](https://img.shields.io/badge/Applied%20Intelligence-2026-4285F4?style=for-the-badge&logo=springer)](https://doi.org/10.1007/s10489-026-07520-7)
 
-> **DACD**：面向流数据的动态自适应概念漂移学习方法。DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
+> **DACD**: A dynamic adaptive concept-drift learning method for streaming data. DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
 
 ### 📬 Contact
 
