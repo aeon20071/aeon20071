@@ -61,7 +61,6 @@ def collect_data():
     data = {
         "login": LOGIN,
         "repos": 0,
-        "private_repos": 0,
         "stars": 0,
         "forks": 0,
         "followers": 0,
@@ -76,7 +75,6 @@ def collect_data():
     try:
         user = api_get("/users/" + LOGIN)
         data["repos"] = user.get("public_repos", 0)
-        data["private_repos"] = user.get("owned_private_repos", 0)
         data["followers"] = user.get("followers", 0)
 
         for page in range(1, 6):
@@ -163,9 +161,9 @@ def render_stats(data):
     longest = "—" if data["longest_streak"] is None else str(data["longest_streak"])
 
     head = [
-        "> 📜 %d Public Repositories · %d Private Repositories" % (data["repos"], data["private_repos"]),
+        "> 📜 %d Public Repositories" % data["repos"],
         "> ⭐ %d Stars · 🍴 %d Forks" % (data["stars"], data["forks"]),
-        "> 🏆 %s Contributions this year · 🔥 Longest streak %s" % (total, longest),
+        "> 🏆 %s Contributions this year · 🔥 Longest streak %s days" % (total, longest),
     ]
 
     langs = sorted(data["languages"].items(), key=lambda kv: (-kv[1], kv[0]))
