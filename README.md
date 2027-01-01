@@ -76,8 +76,8 @@ Python       1 repos  █████████░░░░░░░░░  14
 
 ### 📚 Research
 
-[![Applied Intelligence · 2026](https://img.shields.io/badge/Applied%20Intelligence-2026-4285F4?style=for-the-badge&logo=springer)](https://doi.org/10.1007/s10489-026-07520-7)
-[![Journal of Shandong University (Engineering Science) · 2027]
+[![Applied Intelligence · 2026](https://img.shields.io/badge/Applied%20Intelligence-2026-4285F4?style=flat&logo=springer&logoColor=white)](https://doi.org/10.1007/s10489-026-07520-7)
+![Journal of Shandong University (Engineering Science) · 2027](https://img.shields.io/badge/Journal%20of%20Shandong%20University%20%28Engineering%20Science%29-2027-57606a?style=flat)
 
 - **[DACD](https://doi.org/10.1007/s10489-026-07520-7)** — A dynamic adaptive concept-drift learning method for streaming data. *Applied Intelligence*, 2026. DOI: [10.1007/s10489-026-07520-7](https://doi.org/10.1007/s10489-026-07520-7)
 - **UR-Net** — Uncertainty-Aware Residual Network for Concept Drift Adaptation. *Journal of Shandong University (Engineering Science)*, forthcoming.
